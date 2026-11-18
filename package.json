@@ -1,0 +1,29 @@
+{
+	"name": "@espimarisa/espi.me",
+	"version": "0.0.0",
+	"private": true,
+	"description": "My personal website, blog, and portfolio.",
+	"license": "Zlib",
+	"author": {
+		"name": "Espi Marisa",
+		"email": "hi@espi.me",
+		"url": "https://espi.me"
+	},
+	"repository": {
+		"type": "git",
+		"url": "ssh://git@codeberg.org/espi/espi.me.git"
+	},
+	"type": "module",
+	"scripts": {
+		"format": "oxfmt",
+		"format:check": "oxfmt --check",
+		"lint": "oxlint --type-aware",
+		"lint:fix": "oxlint --type-aware --fix"
+	},
+	"devDependencies": {
+		"@astrojs/compiler-rs": "^0.5.3",
+		"oxfmt": "^0.79.0",
+		"oxlint": "^1.94.0",
+		"tsrs": "^7.1.0-beta.tsrs3"
+	}
+}

@@ -4,8 +4,8 @@
 	"bracketSpacing": true,
 	"embeddedLanguageFormatting": "auto",
 	"endOfLine": "lf",
-	"experimentalTernaries": true,
 	"htmlWhitespaceSensitivity": "ignore",
+	"ignorePatterns": ["dist/**", "node_modules/**", "package-lock.json"],
 	"jsxSingleQuote": false,
 	"objectWrap": "preserve",
 	"overrides": [

@@ -1,0 +1,84 @@
+{
+	"$schema": "./node_modules/oxlint/configuration_schema.json",
+	"categories": {
+		"correctness": "error",
+		"pedantic": "warn",
+		"perf": "error",
+		"suspicious": "error"
+	},
+	"env": {
+		"browser": true,
+		"es2024": true,
+		"node": true
+	},
+	"globals": {
+		"Node": "readonly"
+	},
+	"ignorePatterns": ["dist/**", "node_modules/**", "package-lock.json"],
+	"plugins": [
+		"typescript",
+		"unicorn",
+		"import",
+		"promise",
+		"jsx-a11y",
+		"oxc"
+	],
+	"rules": {
+		"curly": ["error", "all"],
+		"default-case": "error",
+		"default-param-last": "error",
+		"guard-for-in": "error",
+		"import/extensions": ["error", "ignorePackages"],
+		"import/no-cycle": "error",
+		"import/no-namespace": "error",
+		"jsx-a11y/no-noninteractive-element-interactions": "error",
+		"no-bitwise": "error",
+		"no-console": "warn",
+		"no-constant-binary-expression": "error",
+		"no-else-return": "error",
+		"no-empty": "error",
+		"no-negated-condition": "error",
+		"no-nested-ternary": "error",
+		"no-param-reassign": "error",
+		"no-restricted-globals": "error",
+		"no-shadow": "error",
+		"no-throw-literal": "error",
+		"no-useless-concat": "error",
+		"no-useless-escape": "error",
+		"no-var": "error",
+		"one-var": ["error", "never"],
+		"oxc/no-barrel-file": "error",
+		"oxc/no-const-enum": "off",
+		"prefer-const": "error",
+		"radix": "error",
+		"require-await": "error",
+		"typescript/array-type": "error",
+		"typescript/consistent-type-imports": [
+			"error",
+			{
+				"fixStyle": "separate-type-imports",
+				"prefer": "type-imports"
+			}
+		],
+		"typescript/no-floating-promises": "error",
+		"typescript/no-inferrable-types": "error",
+		"typescript/no-namespace": "error",
+		"typescript/no-non-null-assertion": "error",
+		"typescript/no-require-imports": "error",
+		"typescript/prefer-as-const": "error",
+		"typescript/switch-exhaustiveness-check": "error",
+		"unicorn/error-message": "error",
+		"unicorn/no-array-for-each": "error",
+		"unicorn/no-useless-undefined": "error",
+		"unicorn/numeric-separators-style": "error",
+		"unicorn/prefer-at": "error",
+		"unicorn/prefer-date-now": "error",
+		"unicorn/prefer-number-properties": "error",
+		"unicorn/prefer-string-slice": "error",
+		"unicorn/prefer-string-starts-ends-with": "error",
+		"unicorn/prefer-string-trim-start-end": "error",
+		"symbol-description": "error",
+		"unicorn/throw-new-error": "error",
+		"yoda": "error"
+	}
+}
