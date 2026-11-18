@@ -15,15 +15,35 @@
 	},
 	"type": "module",
 	"scripts": {
-		"format": "oxfmt",
+		"build": "NODE_ENV=production astro build",
+		"check": "npm run typecheck && npm run lint && npm run format:check",
+		"dev": "astro dev",
 		"format:check": "oxfmt --check",
+		"format": "oxfmt",
+		"lint:fix": "oxlint --type-aware --fix",
 		"lint": "oxlint --type-aware",
-		"lint:fix": "oxlint --type-aware --fix"
+		"preview": "astro preview",
+		"start": "astro dev",
+		"typecheck": "astro sync && astro check"
+	},
+	"dependencies": {
+		"@astrojs/mdx": "^8.1.6",
+		"@astrojs/sitemap": "^3.7.6",
+		"@fontsource/atkinson-hyperlegible-next": "^5.3.0",
+		"astro": "^7.4.13"
 	},
 	"devDependencies": {
+		"@astrojs/check": "^0.9.12",
 		"@astrojs/compiler-rs": "^0.5.3",
 		"oxfmt": "^0.79.0",
 		"oxlint": "^1.94.0",
-		"tsrs": "^7.1.0-beta.tsrs3"
+		"sass-embedded": "^1.108.2",
+		"tsrs": "^7.1.0-beta.tsrs3",
+		"typescript": "^6.0.3"
+	},
+	"allowScripts": {
+		"sharp@0.33.5": true,
+		"sharp@0.35.5": true,
+		"@parcel/watcher@2.6.0": true
 	}
 }

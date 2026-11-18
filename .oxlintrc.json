@@ -14,7 +14,12 @@
 	"globals": {
 		"Node": "readonly"
 	},
-	"ignorePatterns": ["dist/**", "node_modules/**", "package-lock.json"],
+	"ignorePatterns": [
+		".astro/**",
+		"dist/**",
+		"node_modules/**",
+		"package-lock.json"
+	],
 	"plugins": [
 		"typescript",
 		"unicorn",

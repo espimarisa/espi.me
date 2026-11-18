@@ -1,11 +1,17 @@
 {
 	"arrowParens": "always",
+	"astro": true,
 	"bracketSameLine": true,
 	"bracketSpacing": true,
 	"embeddedLanguageFormatting": "auto",
 	"endOfLine": "lf",
 	"htmlWhitespaceSensitivity": "ignore",
-	"ignorePatterns": ["dist/**", "node_modules/**", "package-lock.json"],
+	"ignorePatterns": [
+		".astro/**",
+		"dist/**",
+		"node_modules/**",
+		"package-lock.json"
+	],
 	"jsxSingleQuote": false,
 	"objectWrap": "preserve",
 	"overrides": [
