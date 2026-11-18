@@ -1,7 +1,13 @@
 _site/
 .cache/
+.directory
+.DS_Store
 .env*
-.jekyll-cache/
-.jekyll-metadata/
+.fseventsd
 .sass-cache/
+.Spotlight-V100
+[Dd]esktop.ini
+*.log*
+*.tsbuildinfo
+dist/
 node_modules/
