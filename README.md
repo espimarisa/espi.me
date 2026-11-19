@@ -4,7 +4,7 @@ My personal website, blog, and portfolio, powered by Astro.
 
 ## Development
 
-1. Ensure you have Node.js >= 26 installed. I recommend using [fnm].
+1. Ensure you have Node.js >= 26 installed. I recommend using [fnm] (`fnm install 26`).
 2. Install dependencies using `npm install --include=dev`.
 3. Running `npm run dev` will start a live server. Yay!
 
