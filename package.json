@@ -17,20 +17,24 @@
 	"scripts": {
 		"build": "NODE_ENV=production astro build",
 		"check": "npm run typecheck && npm run lint && npm run format:check",
-		"dev": "astro dev",
+		"dev": "ASTRO_TELEMETRY_DISABLED=1 astro dev",
 		"format:check": "oxfmt --check",
 		"format": "oxfmt",
 		"lint:fix": "oxlint --type-aware --fix",
 		"lint": "oxlint --type-aware",
-		"preview": "astro preview",
-		"start": "astro dev",
-		"typecheck": "astro sync && astro check"
+		"preview": "ASTRO_TELEMETRY_DISABLED=1 astro preview",
+		"start": "ASTRO_TELEMETRY_DISABLED=1 astro dev",
+		"typecheck": "ASTRO_TELEMETRY_DISABLED=1 astro sync && astro check"
 	},
 	"dependencies": {
 		"@astrojs/mdx": "^8.1.6",
 		"@astrojs/sitemap": "^3.7.6",
 		"@fontsource/atkinson-hyperlegible-next": "^5.3.0",
-		"astro": "^7.4.13"
+		"@sidetrails/astro-cname": "^0.2.0",
+		"astro": "^7.4.13",
+		"astro-ai-robots-txt": "^0.1.5",
+		"astro-favicons": "^3.1.8",
+		"modern-normalize": "^3.0.1"
 	},
 	"devDependencies": {
 		"@astrojs/check": "^0.9.12",
