@@ -14,7 +14,7 @@ import favicons from "astro-favicons";
 export default defineConfig({
 	site: "https://espi.me",
 	output: "static",
-	trailingSlash: "never",
+	trailingSlash: "ignore",
 	compressHTML: process.env.NODE_ENV === "production",
 	build: {
 		format: "directory",
