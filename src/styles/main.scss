@@ -1,1 +1,112 @@
 @use "modern-normalize";
+@use "variables";
+
+//
+// Layout
+//
+
+body {
+	background-color: variables.$color-white-contrast;
+	color: variables.$color-black;
+	font-family: var(--font-atkinson-hyperlegible-next);
+	line-height: 1.5;
+	margin: 0;
+	min-height: 100vh;
+	overflow-wrap: break-word;
+	text-wrap: pretty;
+
+	@media (prefers-color-scheme: dark) {
+		background-color: variables.$color-black-contrast;
+		color: variables.$color-white;
+	}
+}
+
+main {
+	margin: 0 auto;
+	max-width: variables.$site-max-width;
+	padding: variables.$site-padding;
+	width: 100%;
+}
+
+section {
+	margin: 2rem 0;
+}
+
+footer {
+	padding: 0 2rem 2rem 2rem;
+	max-width: variables.$site-max-width;
+	margin: 0 auto;
+}
+
+img,
+image,
+video {
+	display: block;
+	height: auto;
+	max-width: 100%;
+}
+
+//
+// Typography
+//
+
+a {
+	color: variables.$color-pink;
+
+	&:visited {
+		color: variables.$color-pink;
+	}
+
+	&:hover {
+		text-decoration: none;
+		opacity: 0.8;
+	}
+
+	@media (prefers-color-scheme: dark) {
+		color: variables.$color-orange;
+
+		&:visited {
+			color: variables.$color-orange;
+		}
+
+		&:hover {
+			text-decoration: none;
+			opacity: 0.8;
+		}
+	}
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+	font-weight: 600;
+	line-height: 1.25;
+	margin: 1.5rem 0;
+}
+
+h1 {
+	font-size: 2.5rem;
+}
+
+h2 {
+	font-size: 2rem;
+}
+
+h3 {
+	font-size: 1.5rem;
+}
+
+h4 {
+	font-size: 1.25rem;
+}
+
+h5 {
+	font-size: 1.125rem;
+}
+
+h6 {
+	font-size: 1rem;
+}

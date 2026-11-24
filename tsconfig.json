@@ -27,7 +27,8 @@
 			"@/components": ["./src/components/*"],
 			"@/layouts": ["./src/layouts/*"],
 			"@/pages": ["./src/pages/*"],
-			"@/styles": ["./src/styles/*"]
+			"@/styles": ["./src/styles/*"],
+			"@/utils": ["./src/utils/*"]
 		},
 		"resolveJsonModule": true,
 		"resolvePackageJsonExports": true,
